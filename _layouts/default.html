@@ -1,28 +1,13 @@
-<!DOCTYPE html>
-<html lang="{{ site.lang }}" data-theme="dark">
-{% include head.html %}
-<body>
-  <a class="skip-link" href="#main">跳到主要内容</a>
-
-  <!-- 顶部滚动进度 -->
-  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
-
-  {% include nav.html %}
-
-  <!-- 右侧区块导航 -->
-  <nav class="rail" id="rail" aria-label="区块导航">
-    <ul>
-      {% for item in site.data.nav %}
-      <li><a href="#{{ item.id }}" data-rail="{{ item.id }}"><span class="rail-dot"></span><span class="rail-label">{{ item.short }}</span></a></li>
-      {% endfor %}
-    </ul>
-  </nav>
-
-  <main id="main">
-    {{ content }}
-  </main>
-
-  {% include footer.html %}
-  {% include scripts.html %}
-</body>
-</html>
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>莱因维尔，连接未来 · LINEWELL</title>
+<link rel="canonical" href="https://szlinewell.cn/">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="莱因维尔电脑供电线材。探索压纹供电线、显卡供电线与线材定制。">
+<link rel="stylesheet" href="assets/site.css">
+</head><body>
+{{ content }}
+<script src="assets/i18n.js"></script>
+<script src="assets/site.js"></script>
+</body></html>

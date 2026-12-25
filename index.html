@@ -1,15 +1,127 @@
 ---
 layout: default
-html_title: "深圳市莱因维尔实业有限公司 · LINEWELL ｜ 专业电子连接线研发制造商"
-html_desc: "深圳市莱因维尔实业有限公司专注电子连接线与线对板连接器研发制造，自研 UL1007 / UL1569 压花线，通过 ISO9001、ISO14001 及 UL 认证，为 HP、Dell、Lenovo、ASUS、ROG、Corsair 等一流品牌提供稳定可靠的连接方案。"
 ---
+<header>
+<a href="#start" class="brand"><img src="assets/logo_color.png" alt="LINEWELL"></a>
+<div class="tools">
+<button id="language" aria-haspopup="true" aria-expanded="false" aria-controls="locales" aria-label="切换语言"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg><span>简</span><i></i></button>
+<div id="locales" hidden>
+<button lang="zh-CN" aria-pressed="true">简体中文</button>
+<button lang="en" aria-pressed="false">English</button>
+<button lang="zh-HK" aria-pressed="false">繁體中文 · 中國大灣區</button>
+<button lang="zh-TW" aria-pressed="false">繁體中文 · 中國台灣</button>
+</div>
+<a class="ask" href="mailto:sales@szlinewell.com">联系销售 <span>↗</span></a>
+</div></header>
+<main>
+<section id="start">
+<canvas id="loom" aria-hidden="true"></canvas>
+<div class="headline"><h1>莱因维尔<span>，</span>连接未来</h1>
+<p>为电源品牌、装机商和玩家定制供电线材</p>
+<div class="actions"><a class="primary" href="#contact">咨询线材定制 <span>↗</span></a><a class="outline" href="#rog">探索产品 <span>↓</span></a></div></div>
+<div class="footline"><span>LINEWELL　 /　 POWER CABLES</span></div>
+</section>
+<div class="dusk" aria-hidden="true"></div>
+<section id="rog" aria-label="显卡供电线 产品展示">
+<div id="reel"><div class="scene">
+<div class="lightwash"></div>
+<div class="gallery">
+<figure class="active"><img src="assets/product_equalizer_card.jpg" alt="显卡供电线 整线实拍"></figure>
+<figure><img src="assets/gpu-mating.png" alt="显卡供电线 紫色接头与显卡侧 12V-2×6 插座"></figure>
+<figure><img src="assets/cable.png" alt="多股铜导体与编织层剖面示意"></figure>
+<figure><img src="assets/cable_comb.png" alt="ROG 线梳细节"></figure>
+</div>
+<div class="description"><h2>给电流多一条路</h2><div id="copySlide" aria-live="polite"><h3>12V-2×6 整流环模组线</h3><p>为华硕 ROG 打造。供电集中在少数导线时，整流环让更多接触点分担电流，减少局部发热。</p></div>
+<div class="rogLinks"><a href="#hotspot">六路电流越齐越安全吗？ ↓</a><button class="outline" id="compare" aria-haspopup="dialog">热成像对比　↗</button></div></div>
+<div class="track" aria-label="切换产品图片"><button aria-pressed="true">整线实拍</button><button>显卡接口</button><button>线芯结构</button><button>理线细节</button></div>
+</div></div>
+<dialog id="heat"><button class="dismiss" aria-label="关闭">×</button>
+<div id="results">
+<div><h3>600 W 极端失衡测试</h3><p>在 25°C 环境下，华硕移除中间四根 +12V 导线，两侧导线各承载 25 A。该工况下，两款线材的接头温度相差 58.2°C。</p><a href="https://rog.asus.com.cn/power-supply-units/rog-equalizer/rog-equalizer/" target="_blank" rel="noopener">查看华硕原始测试 ↗</a></div>
+<figure><img src="assets/with.png" alt="整流环模组线热成像"><figcaption>带整流环　87.8°C</figcaption></figure>
+<figure><img src="assets/without.png" alt="标准模组线热成像"><figcaption>标准模组线　146.0°C</figcaption></figure>
+</div>
+</dialog>
+<section id="hotspot" aria-labelledby="hotTitle">
+<h2 id="hotTitle">六路电流越齐，<br>就越安全吗<span>？</span></h2>
+<div class="answers">
+<details open><summary>六路读数很接近，接头也可能过热吗？</summary>
+<p>可能。电流表告诉你每一路流过多少电流，却看不出哪个接触点最热。即使电流相同，接触电阻翻倍，那个点的发热功率也会翻倍。实际温度还受散热条件影响。</p>
+<p>判断接头有没有局部过热，关键要看<strong>接触点的最高温度</strong>。</p></details>
+<details><summary>整流环怎样分担电流？</summary>
+<p>整流环在显卡端把多路 +12V 供电连通。即使电流集中在少数几根导线上，也能经由整流环分到更多接触点，减轻个别接触点的发热。</p>
+<p>因此，电源端六根导线的电流可以有差别，显卡端的接触点仍能分担负载。</p></details>
+<details><summary>平时装机也能降温约 58°C 吗？</summary>
+<p>这个温差来自华硕的极端偏载测试。在 25°C 环境、600 W 负载下，只有两侧的导线各承担 25 A。标准线接头约为 146°C，带整流环的接头约为 87.8°C。</p>
+<p>这组数据说明了电流高度集中时两款线材的表现，无法据此推算日常装机的降温幅度。</p>
+<button type="button" aria-haspopup="dialog" id="testLink">查看热成像与测试条件 ↗</button></details>
+</div>
+</section>
+<div class="specs"><div><b>750 mm</b>整线长度</div><div><b>17 A</b>单线载流能力</div><div><b>600 W</b>建议总功率上限</div></div>
+</section>
+<div class="dawn" aria-hidden="true"></div>
+<section id="texture" class="pad">
+<div class="intro"><h2>压纹供电线</h2><p>在 PVC 绝缘层上直接压出连续的菱形纹路。无需额外包覆编织层，线材表面也有细密的立体触感。</p></div>
+<div class="textureGrid">
+<figure id="micro"><img src="assets/grain.jpg" alt="PVC 绝缘表面的菱形压纹显微实拍"><figcaption>压纹表面实拍</figcaption><button id="enlarge" aria-label="放大纹理" aria-pressed="false">＋</button></figure>
+<div class="proof">
+<h3>UL 认证压纹线</h3><p>按型号查看 UL 758 测试记录。</p>
+<div class="models"><button aria-pressed="true">UL 1007</button><button aria-pressed="false">UL 1569</button></div>
+<div id="samples" aria-live="polite"></div>
+<small>UL-CCIC 测试记录 · 仅限所列样品</small></div></div>
+</section>
+<section id="pins" class="pad">
+<div class="pinInfo"><h2>针座连接器</h2><p>选择针距，查看对应的针座、塑壳与端子。</p>
+<div class="pitch" aria-label="选择针距"><button aria-pressed="true">4.20 mm</button><button>3.00 mm</button><button>5.08 mm</button></div>
+<div id="pinData" aria-live="polite"></div>
+<button class="primary" id="diagram" aria-haspopup="dialog">查看工程图 <span>↗</span></button>
+</div>
+<figure class="pinArt">
+<canvas id="socket" role="img" aria-label="针座正视图"></canvas>
+<small>结构示意，尺寸以工程图为准</small></figure>
+<dialog id="drawings"><button class="dismiss" aria-label="关闭">×</button>
+<h3></h3><img src="assets/pin20.png" alt="W4201 工程图"><img hidden src="assets/pin32.png" alt="W3001 工程图"><img hidden src="assets/pin55.png" alt="W5081 工程图">
+</dialog></section>
+<section id="partners" aria-label="客户标志">
+<div class="runway"><div class="logos">
+<button type="button" aria-pressed="false" title="ASUS 华硕"><img src="assets/brand-asus.png" alt="ASUS 华硕" style="--size:116"></button>
+<button type="button" aria-pressed="false" title="ROG 玩家国度"><img src="assets/brand-rog.png" alt="ROG 玩家国度" style="--size:78"></button>
+<button type="button" aria-pressed="false" title="Seasonic 海韵"><img src="assets/brand-seasonic.jpg" alt="Seasonic 海韵" style="--size:138"></button>
+<button type="button" aria-pressed="false" title="CORSAIR 美商海盗船"><img src="assets/brand-corsair.png" alt="CORSAIR 美商海盗船" style="--size:96"></button>
+<button type="button" aria-pressed="false" title="Great Wall 长城电源"><img src="assets/brand-greatwall.png" alt="Great Wall 长城电源" style="--size:121"></button>
+<button type="button" aria-pressed="false" title="CWT 侨威"><img src="assets/brand-cwt.png" alt="CWT 侨威" style="--size:65"></button>
+<button type="button" aria-pressed="false" title="FSP 全汉"><img src="assets/brand-fsp.png" alt="FSP 全汉" style="--size:144"></button>
+</div></div>
+</section>
+</main>
+<footer id="contact">
+<div class="aura" aria-hidden="true"></div>
+<div class="reach">
+<div class="inbox"><h2>线材定制与商务合作</h2>
+<a href="mailto:sales@szlinewell.com">sales@szlinewell.com <span>↗</span></a>
+<button id="copy" aria-live="polite">复制邮箱</button></div>
+<div class="office"><div><strong>深圳市莱因维尔实业有限公司</strong>
+<address>广东省深圳市光明区凤凰街道东坑社区<br>光明大道 481 号乐府广场 1B 栋 801 号</address></div>
+<figure><img src="assets/qr_320.png" alt="莱因维尔微信公众号二维码"><figcaption>微信公众号</figcaption></figure></div>
+</div>
+<svg class="signature" viewBox="0 0 1200 202" aria-hidden="true">
+<defs>
+<linearGradient id="base" gradientUnits="userSpaceOnUse" x2="1200"><stop stop-color="#759bca"/><stop offset=".5" stop-color="#cad6e4"/><stop offset="1" stop-color="#ffd7ad"/></linearGradient>
+<radialGradient id="spot" gradientUnits="userSpaceOnUse" cx="900" cy="85" r="330"><stop stop-color="#ff8000"/><stop offset=".55" stop-color="#ff9a38" stop-opacity=".72"/><stop offset="1" stop-color="#ffad71" stop-opacity="0"/></radialGradient>
+<g id="word"><path d="M0 0H34V128H124V160H0Z" transform="translate(0 36)"/>
+<path d="M142 0H177V160H142Z" transform="translate(0 36)"/>
+<path d="M204 160V0H238L316 103V0H350V160H317L238 57V160Z" transform="translate(0 36)"/>
+<path d="M377 0H502V30H411V64H491V94H411V130H504V160H377Z" transform="translate(0 36)"/>
+<path d="M516 0H553L583 112L616 0H646L679 112L709 0H746L699 160H661L631 61L601 160H563Z" transform="translate(0 36)"/>
+<path d="M760 0H885V30H794V64H874V94H794V130H887V160H760Z" transform="translate(0 36)"/>
+<path d="M910 0H944V128H1034V160H910Z" transform="translate(0 36)"/>
+<path d="M1052 0H1086V128H1200V160H1052Z" transform="translate(0 36)"/></g>
+</defs>
+<use href="#word" fill="url(#base)"/><use href="#word" fill="url(#spot)"/>
+</svg>
+<div class="legal"><span>© 2026 LINEWELL</span><a href="#start">返回顶部 ↑</a></div></footer>
 
-{% include hero.html %}
-{% include sections/about.html %}
-{% include sections/figures.html %}
-{% include sections/products.html %}
-{% include sections/equalizer.html %}
-{% include sections/plants.html %}
-{% include sections/quality.html %}
-{% include sections/partners.html %}
-{% include sections/contact.html %}
+
+
+
+

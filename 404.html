@@ -1,36 +1,18 @@
----
-layout: default
-html_title: "页面未找到 · 深圳市莱因维尔实业有限公司"
-html_desc: "抱歉，您访问的页面不存在。"
----
-
-<section class="hero" id="top">
-  <div class="hero-bg" aria-hidden="true">
-    <span class="orb orb-1" data-parallax="0.10"></span>
-    <span class="orb orb-2" data-parallax="-0.16"></span>
-    <span class="grid"></span>
-  </div>
-
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <p class="hero-eyebrow">ERROR 404</p>
-      <p class="hero-eyebrow-cn">页面未找到 / PAGE NOT FOUND</p>
-      <h1 class="hero-title">
-        <span>这一路</span>
-        <span><em>没有接通</em></span>
-      </h1>
-      <p class="hero-lead">您访问的地址不存在或已被移动。返回首页继续了解我们的产品与制造能力。</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="index.html">
-          <span>返回首页</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
-      </div>
-    </div>
-
-    <figure class="hero-visual">
-      <span class="hero-halo" aria-hidden="true"></span>
-      <img src="assets/images/products/hero-cable.webp" alt="LINEWELL 线束">
-    </figure>
-  </div>
-</section>
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>页面未找到 · LINEWELL</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;text-align:center;color:#0c1b31;background:linear-gradient(130deg,#dfedff,white 45%,#ffedda);font:16px/1.6 "Microsoft YaHei",sans-serif}strong{color:#c85400;letter-spacing:.14em}h1{font-size:clamp(30px,6vw,86px);margin:16px 0}a{display:inline-block;padding:12px 26px;border-radius:40px;background:#0c1b31;color:white;text-decoration:none;margin-top:20px}a:hover{background:#203f65}</style>
+<main><strong>LINEWELL　/　404</strong><h1>这一路没有接通</h1><p>你访问的页面已移动或不存在。</p><a href="/">返回首页 ↗</a></main><script>
+try{
+ const lang=localStorage.getItem('linewell-lang');
+ const copy={
+ 'en':['Page not found','The page has moved or no longer exists.','Back to home ↗'],
+ 'zh-HK':['這一路沒有接通','你瀏覽的頁面已移動或不存在。','返回首頁 ↗'],
+ 'zh-TW':['這一路沒有接通','您瀏覽的頁面已移動或不存在。','回到首頁 ↗']
+ }[lang];
+ if(Array.isArray(copy)){
+ document.documentElement.lang=lang;document.title=copy[0]+' · LINEWELL';
+ ['h1','p','a'].forEach((el,i)=>document.querySelector(el).textContent=copy[i])
+ }
+}catch{}
+</script></html>
